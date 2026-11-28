@@ -27,7 +27,7 @@
     "@vitest/coverage-v8": "^4.1.2",
     "agent-browser": "^0.39.2",
     "eslint": "^9",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "tsx": "^4.23.15",
     "typescript": "^5",
     "vitest": "^4.1.2"
